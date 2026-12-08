@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospitality Case Studies &amp; Hotel Growth | Webbird Groups</title>
+  <meta name="description" content="Explore real direct booking results from Webbird Groups across luxury resorts, boutique hotels, villa collections, eco-lodges, and fine-dining groups worldwide.">
+  
+  <link rel="icon" type="image/png" href="logo.png"><defs><linearGradient id='g' x1='0%' y1='0%' x2='100%' y2='100%'><stop offset='0%' stop-color='%236366F1'/><stop offset='100%' stop-color='%2306B6D4'/></linearGradient></defs><path d='M4 22 C10 18, 16 10, 28 6 C24 16, 18 24, 12 26 C8 27, 5 25, 4 22 Z' fill='url(%23g)'/><circle cx='23' cy='9' r='2' fill='%23ffffff'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- Subtle Ambient Glow Orbs -->
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+  <div class="ambient-glow glow-3" aria-hidden="true"></div>
+
+  <!-- Background Canvas for Antigravity Floating Particles -->
+  <canvas id="antigravity-canvas" class="antigravity-bg" aria-hidden="true"></canvas>
+
+  <!-- Sticky Glass Navbar -->
+  <header class="site-header" id="header">
+    <div class="container header-container">
+      <a href="index.html" class="brand-logo" aria-label="Webbird Groups Home">
+        <img src="logo.png" alt="Webbird Groups Logo" class="brand-logo-img">
+        <div class="brand-text">
+          <span class="brand-name">Webbird</span>
+          <span class="brand-sub">GROUPS</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="case-studies.html" class="nav-link active">Case Studies</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Action & Magnetic Button -->
+      <div class="header-actions">
+        <a href="https://wa.me/94756436179" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-nav" style="padding: 10px 18px; font-size: 0.85rem;">
+          <span>WhatsApp Us</span>
+        </a>
+        <a href="contact.html" class="btn btn-primary btn-nav magnetic-btn" data-magnetic>
+          <span class="btn-text">Book Audit</span>
+          <span class="btn-flare"></span>
+          <svg class="btn-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M3.333 8H12.667M12.667 8L8.667 4M12.667 8L8.667 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-menu-btn" id="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-bar top-bar"></span>
+          <span class="hamburger-bar middle-bar"></span>
+          <span class="hamburger-bar bottom-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <div class="mobile-drawer-inner">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+          <li><a href="services.html" class="mobile-nav-link">Services & Divisions</a></li>
+          <li><a href="case-studies.html" class="mobile-nav-link active">Case Studies</a></li>
+          <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+          <li><a href="contact.html" class="mobile-nav-link mobile-nav-cta">Book Free Growth Audit</a></li>
+        </ul>
+        <div class="mobile-drawer-footer">
+          <p class="mobile-drawer-status">
+            <span class="status-pulse-dot"></span>
+            Accepting 2 Global Brand Partners This Month
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Header Banner -->
+    <section class="page-header-banner">
+      <div class="container">
+        <div class="breadcrumbs">
+          <a href="index.html">Home</a>
+          <span class="breadcrumbs-separator">/</span>
+          <span>Case Studies</span>
+        </div>
+        <div class="section-tag">VERIFIED HOSPITALITY RESULTS</div>
+        <h1 class="page-banner-title">
+          Real Direct Bookings. <br>
+          <span class="text-gradient">Zero OTA Fluff.</span>
+        </h1>
+        <p class="page-banner-subtitle">
+          Discover how our cross-functional teams in Digital, Labs, and Studios scale direct occupancy and ADR for luxury hotels, resorts, and villas worldwide.
+        </p>
+      </div>
+    </section>
+
+    <!-- Filter Tabs Section -->
+    <section class="container">
+      <div class="filter-tabs-wrapper">
+        <div class="filter-tabs-list" role="tablist" aria-label="Filter portfolio projects">
+          <button class="filter-tab-btn active" data-filter="all" role="tab" aria-selected="true">All Case Studies (6)</button>
+          <button class="filter-tab-btn" data-filter="digital" role="tab" aria-selected="false">Webbird Digital</button>
+          <button class="filter-tab-btn" data-filter="labs" role="tab" aria-selected="false">Webbird Labs</button>
+          <button class="filter-tab-btn" data-filter="studios" role="tab" aria-selected="false">Webbird Studios</button>
+        </div>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="portfolio-cards-grid stagger-children" id="portfolio-grid">
+        
+        <!-- Case 1: Pearl Coast Luxury Villas (Digital) -->
+        <article class="portfolio-item glass-card spotlight-card reveal hover-lift" data-category="digital" data-spotlight style="--stagger-index: 0;">
+          <div class="portfolio-card-inner">
+            <div class="portfolio-thumb">
+              <span class="thumb-visual-graphic">VILLAS</span>
+              <span class="thumb-kpi-overlay">$480k+ Direct · Luxury Villas</span>
+            </div>
+            <span class="portfolio-category-tag">Webbird Digital · Google Hotel Ads</span>
+            <h3 class="portfolio-client-title">Pearl Coast Luxury Villas</h3>
+            <p class="portfolio-summary">
+              Shifted bookings away from high-commission OTAs (Booking.com &amp; Agoda) to direct website reservations via Google Hotel Ads targeting UK, German &amp; Australian travelers.
+            </p>
+            <div class="portfolio-kpi-row">
+              <div class="kpi-col">
+                <strong>+340%</strong>
+                <span>Direct Bookings</span>
+              </div>
+              <div class="kpi-col">
+                <strong>$480k+</strong>
+                <span>Direct Revenue</span>
+              </div>
+              <div class="kpi-col">
+                <strong>5.2x</strong>
+                <span>Google Ads ROAS</span>
+              </div>
+            </div>
+            <a href="contact.html" class="portfolio-action-link">
+              <span>Request Property Strategy</span>
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3.333 8H12.667M12.667 8L8.667 4M12.667 8L8.667 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Case 2: AlpenGlow Boutique Chalets (Digital) -->
+        <article class="portfolio-item glass-card spotlight-card" data-category="digital" data-spotlight>
+          <div class="portfolio-card-inner">
+            <div class="portfolio-thumb">
+              <span class="thumb-visual-graphic">CHALETS</span>
+              <span class="thumb-kpi-overlay">$310k/mo · Alpine Hotels</span>
+            </div>
+            <span class="portfolio-category-tag">Webbird Digital · Meta &amp; Search</span>
+            <h3 class="portfolio-client-title">AlpenGlow Boutique Chalets</h3>
+            <p class="portfolio-summary">
+              Lifted shoulder-season occupancy from 42% to 84% and slashed OTA dependency by 68% through feeder-market Reels and Cloudbeds direct checkout.
+            </p>
+            <div class="portfolio-kpi-row">
+              <div class="kpi-col">
+                <strong>$310k+</strong>
+                <span>Monthly Room Rev</span>
+              </div>
+              <div class="kpi-col">
+                <strong>-68%</strong>
+                <span>OTA Dependency</span>
+              </div>
+              <div class="kpi-col">
+                <strong>6.1x</strong>
+                <span>Blended ROAS</span>
+              </div>
+            </div>
+            <a href="contact.html" class="portfolio-action-link">
+              <span>Request Property Strategy</span>
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3.333 8H12.667M12.667 8L8.667 4M12.667 8L8.667 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Case 3: Azure Cove Resort & Spa (Digital) -->
+        <article class="portfolio-item glass-card spotlight-card" data-category="digital" data-spotlight>
+          <div class="portfolio-card-inner">
+            <div class="portfolio-thumb">
+              <span class="thumb-visual-graphic">RESORT</span>
+              <span class="thumb-kpi-overlay">$1.4M Pipeline · Wellness</span>
+            </div>
+            <span class="portfolio-category-tag">Webbird Digital · Retreat Funnels</span>
+            <h3 class="portfolio-client-title">Azure Cove Resort &amp; Spa</h3>
+            <p class="portfolio-summary">
+              Scaled 7-night wellness retreat packages ($3,500+ ADR) across US &amp; Middle East guests via YouTube, Google Search, and WhatsApp Concierge quoting.
+            </p>
+            <div class="portfolio-kpi-row">
+              <div class="kpi-col">
+                <strong>$1.4M</strong>
+                <span>Direct Pipeline</span>
+              </div>
+              <div class="kpi-col">
+                <strong>+285%</strong>
+                <span>Retreat Packages</span>
+              </div>
+              <div class="kpi-col">
+                <strong>4.9x</strong>
+                <span>Blended ROAS</span>
+              </div>
+            </div>
+            <a href="contact.html" class="portfolio-action-link">
+              <span>Request Property Strategy</span>
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3.333 8H12.667M12.667 8L8.667 4M12.667 8L8.667 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Case 4: Saffron & Tide Fine Dining Group (Studios) -->
+        <article class="portfolio-item glass-card spotlight-card" data-category="studios" data-spotlight>
+          <div class="portfolio-card-inner">
+            <div class="portfolio-thumb">
+              <span class="thumb-visual-graphic">DINING</span>
+              <span class="thumb-kpi-overlay">+220% Covers · Hospitality</span>
+            </div>
+            <span class="portfolio-category-tag">Webbird Studios · Film &amp; Brand</span>
+            <h3 class="portfolio-client-title">Saffron &amp; Tide Fine Dining</h3>
+            <p class="portfolio-summary">
+              Produced chef-table cinematic Reels and a luxury private-dining portal that booked 48 corporate &amp; wedding buyouts across London and Dubai venues.
+            </p>
+            <div class="portfolio-kpi-row">
+              <div class="kpi-col">
+                <strong>+220%</strong>
+                <span>Direct Reservations</span>
+              </div>
+              <div class="kpi-col">
+                <strong>48</strong>
+                <span>Private Buyouts</span>
+              </div>
+              <div class="kpi-col">
+                <strong>#1 Rank</strong>
+                <span>Fine Dining Local SEO</span>
+              </div>
+            </div>
+            <a href="contact.html" class="portfolio-action-link">
+              <span>Request Property Strategy</span>
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3.333 8H12.667M12.667 8L8.667 4M12.667 8L8.667 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Case 5: GrandStay Direct Booking Engine (Labs) -->
+        <article class="portfolio-item glass-card spotlight-card" data-category="labs" data-spotlight>
+          <div class="portfolio-card-inner">
+            <div class="portfolio-thumb">
+              <span class="thumb-visual-graphic">ENGINE</span>
+              <span class="thumb-kpi-overlay">SiteMinder + AI · Hotel Tech</span>
+            </div>
+            <span class="portfolio-category-tag">Webbird Labs · Booking Engine &amp; CRO</span>
+            <h3 class="portfolio-client-title">GrandStay Direct Booking Suite</h3>
+            <p class="portfolio-summary">
+              Re-engineered a 12-property hotel group's booking flow with 0.6s mobile speed, live SiteMinder rate sync, Apple Pay, and 24/7 AI Concierge chat.
+            </p>
+            <div class="portfolio-kpi-row">
+              <div class="kpi-col">
+                <strong>0.6s</strong>
+                <span>Load Speed</span>
+              </div>
+              <div class="kpi-col">
+                <strong>+64%</strong>
+                <span>Direct Checkouts</span>
+              </div>
+              <div class="kpi-col">
+                <strong>99.9%</strong>
+                <span>PMS Sync Uptime</span>
+              </div>
+            </div>
+            <a href="contact.html" class="portfolio-action-link">
+              <span>Request Property Strategy</span>
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3.333 8H12.667M12.667 8L8.667 4M12.667 8L8.667 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+        <!-- Case 6: Emerald Canopy Eco-Lodges (Studios) -->
+        <article class="portfolio-item glass-card spotlight-card" data-category="studios" data-spotlight>
+          <div class="portfolio-card-inner">
+            <div class="portfolio-thumb">
+              <span class="thumb-visual-graphic">LODGE</span>
+              <span class="thumb-kpi-overlay">$390k Direct · Eco-Resorts</span>
+            </div>
+            <span class="portfolio-category-tag">Webbird Studios · 3D Tours &amp; Video</span>
+            <h3 class="portfolio-client-title">Emerald Canopy Eco-Lodges</h3>
+            <p class="portfolio-summary">
+              Crafted a luxury eco-hospitality identity, 3D canopy-suite walkthroughs, and Instagram storytelling that drove $390k in direct international stays in 90 days.
+            </p>
+            <div class="portfolio-kpi-row">
+              <div class="kpi-col">
+                <strong>$390k</strong>
+                <span>Direct Stays (90d)</span>
+              </div>
+              <div class="kpi-col">
+                <strong>3.8x</strong>
+                <span>Avg. Stay Value</span>
+              </div>
+              <div class="kpi-col">
+                <strong>6.4%</strong>
+                <span>Reel Engagement</span>
+              </div>
+            </div>
+            <a href="contact.html" class="portfolio-action-link">
+              <span>Request Property Strategy</span>
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3.333 8H12.667M12.667 8L8.667 4M12.667 8L8.667 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Consultation CTA Banner -->
+    <section class="section-padding">
+      <div class="container text-center">
+        <div class="glass-card" style="padding: var(--space-8) var(--space-4); max-width: 900px; margin: 0 auto; border-color: rgba(255, 42, 133, 0.4);">
+          <div class="section-tag">BE OUR NEXT GLOBAL SUCCESS STORY</div>
+          <h2 class="section-title">Ready For Your Own Growth Curve?</h2>
+          <p class="section-subtitle" style="margin-bottom: var(--space-4);">
+            Let our senior growth architects audit your current ad accounts, website funnels, and international scaling potential. Zero cost, zero obligation.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 16px;">
+            <a href="contact.html" class="btn btn-primary btn-lg magnetic-btn" data-magnetic>
+              <span>Request Your Free 20-Page Growth Audit</span>
+              <svg width="18" height="18" viewBox="0 0 16 16" fill="none"><path d="M3.333 8H12.667M12.667 8L8.667 4M12.667 8L8.667 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </a>
+            <a href="https://facebook.com/Webbirdgroups" target="_blank" rel="noopener noreferrer" class="btn btn-facebook btn-lg magnetic-btn" data-magnetic>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+              <span>Follow on Facebook</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Back-to-Top Floating Orb -->
+  <button class="back-to-top-btn" id="back-to-top" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+      <path d="M9 14V4M9 4L4 9M9 4L14 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-top-grid">
+        <div class="footer-brand-col">
+          <a href="index.html" class="brand-logo" aria-label="Webbird Groups Home">
+            <img src="logo.png" alt="Webbird Groups Logo" class="brand-logo-img">
+            <div class="brand-text">
+              <span class="brand-name">Webbird</span>
+              <span class="brand-sub">GROUPS</span>
+            </div>
+          </a>
+          <p class="footer-mission-text">
+            A global hospitality digital marketing agency. Built for luxury hotels, boutique resorts, villas, and destination brands worldwide.
+          </p>
+          <div class="system-status-indicator">
+            <span class="status-pulse-green"></span>
+            <span>All Hospitality Growth Engines Operational · Serving Properties Worldwide</span>
+          </div>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4 class="footer-col-title">Divisions</h4>
+          <ul class="footer-links-list">
+            <li><a href="services.html#digital">Google Hotel Ads &amp; Meta Travel</a></li>
+            <li><a href="services.html#labs">Direct Booking &amp; PMS Sync</a></li>
+            <li><a href="services.html#studios">Resort Film &amp; 3D Tours</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav-col">
+          <h4 class="footer-col-title">Company</h4>
+          <ul class="footer-links-list">
+            <li><a href="index.html">Home Overview</a></li>
+            <li><a href="services.html">Hospitality Services</a></li>
+            <li><a href="about.html">About &amp; Global Hubs</a></li>
+            <li><a href="contact.html">Apply for Property Audit</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav-col footer-newsletter-col">
+          <h4 class="footer-col-title">The Hospitality Growth Dispatch</h4>
+          <p class="newsletter-sub">
+            Get our monthly private teardown of high-ROAS hotel campaigns and direct-booking strategies.
+          </p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed to the Hospitality Growth Dispatch!'); this.reset();">
+            <input type="email" class="newsletter-input" placeholder="gm@yourhotel.com" required aria-label="Email for newsletter">
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3.333 8H12.667M12.667 8L8.667 4M12.667 8L8.667 12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <p class="copyright-text">
+          &copy; <span id="current-year">2026</span> Webbird Groups Inc. No. 110, Samanalagama, Hatton, Sri Lanka.
+        </p>
+        <div class="footer-social-links">
+          <a href="https://facebook.com/Webbirdgroups" target="_blank" rel="noopener noreferrer" class="social-icon-link facebook" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+          </a>
+          <a href="https://wa.me/94756436179" target="_blank" rel="noopener noreferrer" class="social-icon-link whatsapp" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+            </svg>
+          </a>
+          <a href="#" class="social-icon-link" aria-label="Twitter / X"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+          <a href="#" class="social-icon-link" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
